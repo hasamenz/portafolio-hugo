@@ -1,0 +1,25 @@
+# Configuracion de editores
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Credenciales y claves privadas
+*.pem
+*.key
+
+# Dependencias futuras
+node_modules/

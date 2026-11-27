@@ -1,57 +1,80 @@
-# DEVELOPER PORTFOLIO
 
-A portfolio website template for campers
+# HS.dev - Portafolio profesional
 
-![jane-doe](jane-shot.png)
+Portafolio personal orientado a soporte TI,
+administracion de sistemas, desarrollo de software
+y Cloud Computing.
 
-## Author
+## Objetivo
 
-[@koladechris](https://www.twitter.com/koladechris)
+Presentar mi experiencia profesional, habilidades
+tecnicas, proyectos y formacion continua.
 
-## Github repo
+## Tecnologias utilizadas
 
-This is the [link](https://github.com/Ksound22/developer-portfolio) to the Github repo of the project
+- HTML5
+- CSS3
+- JavaScript
+- Font Awesome
+- Git
+- GitHub
 
-## Sample Website
+## Funcionalidades
 
-A live demo is already available via this [link](https://eager-williams-af0d00.netlify.app/?)
+- Diseno responsive.
+- Menu hamburguesa.
+- Galeria dinamica de proyectos.
+- Filtros por categorias.
+- Galeria de certificaciones.
+- Visualizacion de certificados mediante modales.
+- Descarga de documentos PDF.
+- Animaciones con Intersection Observer.
+- Navegacion activa.
+- Barra de progreso de desplazamiento.
+- Boton para volver arriba.
+- Contacto y copia de correo electronico.
+- Soporte para movimiento reducido.
 
-## Tech Stack
+## Estructura del proyecto
 
-**Client:** HTML, CSS, Vanilla JavaSCript
+    portfolio/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   ├── script.js
+    │   ├── proyectos.js
+    │   └── certificados.js
+    ├── img/
+    ├── docs/
+    ├── .gitignore
+    └── README.md
 
-## Tools Used
+## Ejecucion local
 
-Below are are list of tools used, and the precise things they were used for:
+1. Clonar el repositorio.
+2. Abrir el proyecto en Visual Studio Code.
+3. Ejecutar index.html mediante Live Server.
 
-- [Ion Icons](https://ionic.io/ionicons) for hambuger menu bar
-- [Drawkit](https://www.drawkit.io/) for Jane Doe illustration
-- [Icon8](https://icons8.com/) for animated icons and skills icons
-- [Animate CSS](https://animate.style/) for Jane Doe's bio text animation
-- [Formspree](https://formspree.io/) for contact form submision and straight delivery to Gmail
+## Rendimiento
 
-## Folder Structure
+Resultados de pruebas locales con Lighthouse:
 
-The index.html and readme files are in the root folder, alongside the screenshot included in the readme.
+- Performance Mobile: 94/100
+- First Contentful Paint: 1.8 s
+- Largest Contentful Paint: 2.9 s
+- Total Blocking Time: 0 ms
+- Cumulative Layout Shift: 0
 
-The assets folder contains the CSS and JavaScript files, all images and icons used, in their respective folders.
+## Despliegue
 
-## Customization Guide
+Pendiente de publicacion en Amazon S3
+y Amazon CloudFront.
 
-The various sections in the HTML and CSS are well commented, so feel free to change whatever doesn't suit you need.
+## Autor
 
-The JavaScript functions are commented too, so you will know what the functions and selections do.
+Hugo Segura
 
-I used Ion Icons and Icons8 for the icons, but feel free to use fontawesome or any other icon library you want.
+IT Support & Infrastructure
 
-For the form submission, formspree was used. You can get a hands-on tutorial on how to use formspree by watching this [YouTube video](https://formspree.io/). Submissions will be delivered straignt into the specified Gmail account.
-
-In addition to formspree, you can also use Netlify form submission in case you deploy there. Brad Traversy has a [video tutorial](https://www.youtube.com/watch?v=6ElQ689HRcY) on how to do it.
-
-If you encounter problems customizing, reach out to me by sending me a DM on my [Twitter](https://www.twitter.com/koladechris).
-
-## Acknowledgements
-
-- [Awesome Readme Templates](https://awesomeopensource.com/project/elangosundar/awesome-README-templates)
-- [Awesome README](https://github.com/matiassingers/awesome-readme)
-- [How to write a Good readme](https://bulldogjob.com/news/449-how-to-write-a-good-readme-for-your-github-project)
+![Vista previa del portafolio](img/imgportfolio.webp.webp)

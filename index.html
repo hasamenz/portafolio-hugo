@@ -1,295 +1,921 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!--CSS Styles -->
-    <link rel="stylesheet" href="assets/css/styles.css" />
+    <title>Hugo Segura | Portafolio</title>
 
-    <!-- Favicons -->
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/icons/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/icons/favicon-32x32.png"
-    />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- Animate CSS CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-    />
-    <title>Hugo Segura | Web Developer</title>
-  </head>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
-  <body>
-    <!-- Navbar -->
-    <nav>
-      <h1>Hugo Segura</h1>
-      <ul class="navegacion">
-        <li><a href="#sobremi" class="nav-link">Acerca de Mí</a></li>
-        <li><a href="#habilidaes" class="nav-link">Habilidades</a></li>
-        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
-        <li><a href="#contacto" class="nav-link">Contacto</a></li>
-      </ul>
-      <button class="menu-hamburguesa" id="menu-hamburguesa">
-        <ion-icon class="barras" name="menu-outline"></ion-icon>
-      </button>
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="#inicio" class="logo">
+            HS<span>.dev</span>
+        </a>
+
+        <!-- Boton hamburguesa -->
+
+        <button type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+
+            <i class="fa-solid fa-bars"
+               aria-hidden="true"></i>
+
+        </button>
+
+        <!-- Menu de navegacion -->
+
+        <ul class="nav-menu" id="nav-menu">
+
+            <li><a href="#inicio">Inicio</a></li>
+
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+
+            <li><a href="#habilidades">Habilidades</a></li>
+
+            <li><a href="#proyectos">Proyectos</a></li>
+
+            <li><a href="#experiencia">Experiencia</a></li>
+
+            <li><a href="#certificaciones">Certificaciones</a></li>
+
+            <li><a href="#contacto">Contacto</a></li>
+
+        </ul>
+
     </nav>
+    <div class="scroll-progress"
+     id="scroll-progress"
+     aria-hidden="true">
+    </div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="sobremi">
-      <img
-        src="assets/images/wfh_1.svg"
-        alt="jane-doe"
-        loading="lazy"
-        class="hero-img"
-      />
-      <div class="bio animate__animated animate__shakeX">
-        <h2 class="bio-titulo">Sobre Mí</h2>
-        <p class="bio-texto">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia sed
-          dolorem fugit sapiente porro veniam pariatur dolore nostrum delectus
-          inventore tempore minus nemo, iste ullam illo laboriosam maiores
-          repudiandae quos!
-        </p>
-      </div>
+</header>
+
+
+
+    <main>
+
+        
+<section id="inicio" class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <p class="hero-greeting">
+                Hola, mi nombre es
+            </p>
+
+            <h1>Hugo Segura</h1>
+
+            <h2 class="hero-subtitle">
+                IT Support & Infrastructure
+            </h2>
+
+            <p class="hero-description">
+                Profesional de tecnología con experiencia
+                en soporte TI y en constante formación
+                en administración de sistemas, desarrollo
+                backend y Cloud Computing.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#proyectos" class="btn btn-primary">
+                    Ver proyectos
+                </a>
+
+                <a href="docs/cv/Hugo Segura Alva CV.pdf"
+                   class="btn btn-secondary"
+                   download>
+                    Descargar CV
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="img/foto/INFRA.png"
+                 alt="Fotografía profesional de Hugo Segura">
+
+        </div>
+
+    </div>
+
 </section>
 
-    <!-- More about -->
-    <section class="mas-sobre">
-      <h2>Más sobre mí</h2>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis
-        nesciunt excepturi quos obcaecati incidunt voluptatem ipsam sunt ipsum,
-        autem deleniti cupiditate molestias quis unde quae totam porro dicta
-        iure animi inventore, veniam hic! Omnis nulla, delectus a voluptatibus
-      </p>
-      <p>
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequuntur
-        nostrum dolor minus, libero delectus praesentium perferendis
-      </p>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero,
-        consequuntur labore? Ea totam voluptas amet!
-      </p>
-    </section>
 
-    <!-- Skills section -->
-    <section class="habilidades" id="habilidaes">
-      <h2 class="encabezado-habilidad">Mis mejores habilidades</h2>
+        
+<section id="sobre-mi" class="section about">
 
-      <div class="contenedor-habilidades">
-        <div class="first-set animate__animated animate__pulse">
-          <img
-            src="assets/icons/icons8-html-5.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-css3.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-javascript.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
+    <div class="container">
+
+        <div class="section-header">
+            <p class="section-label">Conóceme</p>
+            <h2 class="section-title">Sobre mí</h2>
         </div>
 
-        <div class="second-set animate__animated animate__pulse">
-          <img
-            src="assets/icons/icons8-bootstrap.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-react-native.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
-          <img
-            src="assets/icons/icons8-git.svg"
-            alt=""
-            loading="lazy"
-            class="icon icon-card"
-          />
-        </div>
-      </div>
-    </section>
+        <div class="about-grid">
 
-    <!-- Projects section -->
-    <section class="proyectos" id="proyectos">
-      <h2 class="titulo-de-proyectos">Algunos de mis proyectos recientes</h2>
-      <div class="contenedor-de-proyectos">
-        <div class="detalle-de-proyectos tarjeta-de-proyecto">
-          <img
-            src="assets/images/expenseTracker.png"
-            alt="rastreador-de-gastos"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="titulo-de-proyectoss">Rastreador de Gastos</h3>
-          <p class="texto-detalle-de-proyectos">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas
-            ratione vel inventore labore commodi modi quos culpa aut saepe!
-            Alias!
-          </p>
-          <a href="#" target="_blank" class="enlace-de-proyecto">Check it Out</a>
-        </div>
-        <div class="detalle-de-proyectos tarjeta-de-proyecto ">
-          <img
-            src="assets/images/netflixClone.png"
-            alt="netflic-clone"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="titulo-de-proyectos">Netflix Clone</h3>
-          <p class="texto-detalle-de-proyectos">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas
-            ratione vel inventore labore commodi modi quos culpa aut saepe!
-            Alias!
-          </p>
-          <a href="#" target="_blank" class="project-link">Check it Out</a>
-        </div>
-        <div class="detalle-de-proyectos tarjeta-de-proyecto">
-          <img
-            src="assets/images/greenyEarth.png"
-            alt="greeny-earth"
-            loading="lazy"
-            class="project-pic"
-          />
-          <h3 class="titulo-de-proyectos">Greeny Earth</h3>
-          <p class="texto-detalle-de-proyectos">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas
-            ratione vel inventore labore commodi modi quos culpa aut saepe!
-            Alias!
-          </p>
-          <a href="#" target="_blank" class="enlace-de-proyecto">Echale un vistazo!</a>
-        </div>
-      </div>
-    </section>
+            <div class="about-content">
 
-    <!-- Contact section -->
-    <section class="contacto" id="contacto">
-      <h2>Contactame</h2>
-      <div class="contenedor-formulario-contacto">
-        <div class="formulario-contacto">
-          <form action="https://formspree.io/f/xyylngw" method="POST">
-            <div class="control-formulario">
-              <label for="name">Nombre</label>
-              <input
-                type="text"
-                id="name"
-                name="sender-name"
-                placeholder="Escribe tu nombre"
-                class="input-field"
-                required
-              />
+                <h3>
+                    Conectando infraestructura y
+                    desarrollo de software
+                </h3>
+
+                <p>
+                    Soy un profesional de tecnologías de
+                    la información con experiencia en
+                    soporte técnico, resolución de
+                    incidencias y administración de
+                    equipos informáticos.
+                </p>
+
+                <p>
+                    Actualmente estoy ampliando mis
+                    conocimientos en administración de
+                    sistemas Windows y Linux, desarrollo
+                    backend con Java y tecnologías Cloud.
+                </p>
+
+                <p>
+                    Mi objetivo es desarrollar soluciones
+                    tecnológicas eficientes, seguras y
+                    orientadas a las necesidades del negocio.
+                </p>
+
+                <div class="about-location">
+                  <i class="fa-solid fa-location-dot"></i>
+                  Lima, Perú
+                </div>
+
             </div>
-            <div class="control-formulario">
-              <label for="email">Correo Electrónico</label>
-              <input
-                type="email"
-                id="email"
-                name="sender-email"
-                placeholder="Ingreso tu correo electrónico"
-                class="input-field"
-                required
-              />
-            </div>
-            <div class="control-formulario">
-              <label for="mensaje">Mensaje</label>
-              <textarea
-                id="mensaje"
-                cols="60"
-                rows="10"
-                placeholder="Escribe tu mensaje"
-                name="mensaje"
-                class="input-field"
-                required
-              ></textarea>
-            </div>
-            <input
-              type="submit"
-              value="Enviar"
-              id="submit-btn"
-              class="submit-btn"
-            />
-          </form>
-        </div>
-      </div>
-    </section>
 
-    <!-- Social accounts - Fixed to the right -->
-    <div class="sociales">
-      <a href="#" target="_blank"
-        ><img
-          src="assets/icons/icons8-twitter-circled.gif"
-          alt="Twitter"
-          loading="lazy"
-          class="socicon"
-      /></a>
-      <a href="#" target="_blank"
-        ><img
-          src="assets/icons/icons8-instagram.gif"
-          alt="Instagram"
-          loading="lazy"
-          class="socicon"
-      /></a>
-      <a href="#" target="_blank"
-        ><img
-          src="assets/icons/icons8-linkedin-circled.gif"
-          alt="Linkedin"
-          loading="lazy"
-          class="socicon"
-      /></a>
-      <a href="#" target="_blank"
-        ><img src="assets/icons/icons8-github.gif" alt="Github" class="socicon"
-      /></a>
+            <div class="about-stats">
+
+                <div class="stat-card">
+                    <span class="stat-number">6 años</span>
+                    <p>Experiencia en soporte TI</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">
+                        Aprendizaje continuo
+                    </span>
+                    <p>Infraestructura y desarrollo</p>
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
-    <!-- icon up -->
-    <i class="desplazarse-hacia-arriba" id="desplazarse-hacia-arriba"
-    ><img
-      src="assets/icons/icons8-upward-arrow.gif"
-      class="socicon up-arrow"
-      alt="desplazarse-hacia-arriba"
-  /></i>
-    <!-- Footer section -->
-    <footer>
-      <p class="copy">&copy; Copyright 2024</p>
-      <p class="copy">
-        Built with &#x2661; by
-        <a href="https://twitter.com/koladechris" target="_blank"
-          >HuGo Segura</a
-        >
-      </p>
+
+</section>
+
+
+        
+<section id="habilidades" class="section skills">
+
+    <div class="container">
+
+        <div class="section-header">
+            <p class="section-label">Mis conocimientos</p>
+            <h2 class="section-title">
+                Habilidades técnicas
+            </h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <!-- Desarrollo -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Desarrollo de software</h3>
+
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>PostgreSQL</span>
+                </div>
+
+            </article>
+
+            <!-- Infraestructura -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+
+                <h3>Infraestructura TI</h3>
+
+                <div class="skill-tags">
+                    <span>Windows Server</span>
+                    <span>Active Directory</span>
+                    <span>Linux</span>
+                    <span>Ubuntu</span>
+                    <span>Hyper-V</span>
+                    <span>VMware</span>
+                </div>
+
+            </article>
+
+            <!-- Redes y seguridad -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <h3>Redes y seguridad</h3>
+
+                <div class="skill-tags">
+                    <span>TCP/IP</span>
+                    <span>DNS</span>
+                    <span>DHCP</span>
+                    <span>BitLocker</span>
+                    <span>GPO</span>
+                    <span>Firewall</span>
+                </div>
+
+            </article>
+
+            <!-- Cloud -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-cloud"></i>
+                </div>
+
+                <h3>Cloud Computing</h3>
+
+                <div class="skill-tags">
+                    <span>AWS</span>
+                    <span>Amazon S3</span>
+                    <span>Amazon EC2</span>
+                    <span>CloudTrail</span>
+                </div>
+
+                <p class="skill-status">
+                    En formación
+                </p>
+
+            </article>
+
+            <!-- Soporte técnico -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+
+                <h3>Soporte técnico</h3>
+
+                <div class="skill-tags">
+                    <span>Windows 10/11</span>
+                    <span>Hardware</span>
+                    <span>Troubleshooting</span>
+                    <span>Gestión de incidencias</span>
+                </div>
+
+            </article>
+
+            <!-- Herramientas -->
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-terminal"></i>
+                </div>
+
+                <h3>Herramientas y automatización</h3>
+
+                <div class="skill-tags">
+                    <span>PowerShell</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>IntelliJ IDEA</span>
+                    <span>Postman</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<section id="proyectos" class="section projects">
+
+    <div class="container">
+
+        <div class="section-header">
+            <p class="section-label">Mi trabajo</p>
+            <h2 class="section-title">Mis proyectos</h2>
+
+            <p class="section-description">
+                Aplicaciones, soluciones y laboratorios
+                tecnológicos.
+            </p>
+        </div>
+
+        <div class="project-filters">
+
+            <button class="filter-btn active"
+                    data-category="todos">
+                Todos
+            </button>
+
+            <button class="filter-btn"
+                    data-category="desarrollo">
+                Desarrollo
+            </button>
+
+            <button class="filter-btn"
+                    data-category="infraestructura">
+                Infraestructura
+            </button>
+
+            <button class="filter-btn"
+                    data-category="automatizacion">
+                Automatización
+            </button>
+
+            <button class="filter-btn"
+                    data-category="cloud">
+                Cloud
+            </button>
+
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+            <!-- Tarjetas generadas con JavaScript -->
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<section id="experiencia" class="section experience">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <p class="section-label">Mi trayectoria</p>
+
+            <h2 class="section-title">
+                Experiencia profesional
+            </h2>
+
+            <p class="section-description">
+                Mi trayectoria en el sector de
+                tecnologías de la información.
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <!-- Teleperformance -->
+
+            <article class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-header">
+
+                        <div class="company-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <div class="experience-info">
+
+                            <h3>Analista de soporte técnico</h3>
+
+                            <p class="company-name">
+                                Teleperformance
+                            </p>
+
+                        </div>
+
+                        <span class="experience-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            3 años
+                        </span>
+
+                    </div>
+
+                    <ul class="experience-list">
+
+                        <li>
+                            Diagnóstico y resolución de
+                            incidencias técnicas.
+                        </li>
+
+                        <li>
+                            Soporte a usuarios y estaciones
+                            de trabajo.
+                        </li>
+
+                        <li>
+                            Configuración y mantenimiento
+                            de equipos informáticos.
+                        </li>
+
+                        <li>
+                            Gestión y seguimiento de
+                            solicitudes de soporte.
+                        </li>
+
+                    </ul>
+
+                    <div class="skill-tags">
+                        <span>Windows</span>
+                        <span>Troubleshooting</span>
+                        <span>Soporte TI</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Innova Schools -->
+
+            <article class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-header">
+
+                        <div class="company-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <div class="experience-info">
+
+                            <h3>Asistente de soporte técnico</h3>
+
+                            <p class="company-name">
+                                Innova Schools
+                            </p>
+
+                        </div>
+
+                        <span class="experience-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            3 años
+                        </span>
+
+                    </div>
+
+                    <ul class="experience-list">
+
+                        <li>
+                            Soporte técnico a usuarios
+                            del entorno educativo.
+                        </li>
+
+                        <li>
+                            Mantenimiento preventivo y
+                            correctivo de equipos.
+                        </li>
+
+                        <li>
+                            Instalación y configuración
+                            de software.
+                        </li>
+
+                        <li>
+                            Resolución de problemas
+                            de conectividad.
+                        </li>
+
+                    </ul>
+
+                    <div class="skill-tags">
+                        <span>Hardware</span>
+                        <span>Windows</span>
+                        <span>Redes</span>
+                        <span>Soporte TI</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<section id="certificaciones" class="section certificates">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <p class="section-label">
+                Formación continua
+            </p>
+
+            <h2 class="section-title">
+                Mis certificaciones
+            </h2>
+
+            <p class="section-description">
+                Certificados y formación complementaria
+                en tecnologías de la información.
+            </p>
+
+        </div>
+
+        <!-- Filtros -->
+
+        <div class="certificate-filters">
+
+            <button type="button"
+                    class="cert-filter-btn active"
+                    data-category="todos">
+                Todos
+            </button>
+
+            <button type="button"
+                    class="cert-filter-btn"
+                    data-category="desarrollo">
+                Desarrollo
+            </button>
+
+            <button type="button"
+                    class="cert-filter-btn"
+                    data-category="infraestructura">
+                Infraestructura
+            </button>
+
+            <button type="button"
+                    class="cert-filter-btn"
+                    data-category="cloud">
+                Cloud
+            </button>
+
+            <button type="button"
+                    class="cert-filter-btn"
+                    data-category="redes">
+                Redes y seguridad
+            </button>
+
+            <button type="button"
+                    class="cert-filter-btn"
+                    data-category="automatizacion">
+                Automatización
+            </button>
+
+        </div>
+
+        <!-- Tarjetas dinamicas -->
+
+        <div class="certificates-grid"
+             id="certificates-grid">
+        </div>
+
+        <!-- Mostrar mas -->
+
+        <div class="certificates-footer">
+
+            <p id="certificates-counter"
+               aria-live="polite">
+            </p>
+
+            <button type="button"
+                    class="btn btn-secondary"
+                    id="show-more-certificates"
+                    hidden>
+                Mostrar más certificados
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<section id="contacto" class="section contact">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <p class="section-label">
+                Conectemos
+            </p>
+
+            <h2 class="section-title">
+                Contáctame
+            </h2>
+
+            <p class="section-description">
+                ¿Tienes una oportunidad profesional
+                o un proyecto en mente?
+                Estaré encantado de conversar contigo.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- Correo electronico -->
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <h3>Correo electrónico</h3>
+
+                <p>Envíame un mensaje directamente.</p>
+
+                <a href="mailto:correo@ejemplo.com"
+                   class="contact-link">
+
+                    Enviar correo
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </article>
+
+            <!-- LinkedIn -->
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+
+                <h3>LinkedIn</h3>
+
+                <p>Conoce mi perfil profesional.</p>
+
+                <a href="https://www.linkedin.com/in/TU-USUARIO/"
+                   class="contact-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Ver perfil
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </article>
+
+            <!-- GitHub -->
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-brands fa-github"></i>
+                </div>
+
+                <h3>GitHub</h3>
+
+                <p>Explora mis proyectos y repositorios.</p>
+
+                <a href="https://github.com/TU-USUARIO"
+                   class="contact-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Ver repositorios
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- Bloque de contacto directo -->
+
+        <div class="contact-cta">
+
+            <h3>¿Conversamos?</h3>
+
+            <p>
+                Abierto a nuevas oportunidades profesionales
+                y colaboraciones tecnológicas.
+            </p>
+
+            <div class="email-container">
+
+                <span id="contact-email">
+                    correo@ejemplo.com
+                </span>
+
+                <button type="button"
+                        id="copy-email"
+                        class="copy-email-btn">
+
+                    <i class="fa-regular fa-copy"></i>
+                    Copiar correo
+
+                </button>
+
+            </div>
+
+            <p id="copy-message"
+               role="status"
+               aria-live="polite">
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+<dialog id="certificate-modal"
+        class="certificate-modal"
+        aria-labelledby="modal-certificate-title">
+
+    <div class="certificate-modal-header">
+
+        <h3 id="modal-certificate-title">
+            Certificado
+        </h3>
+
+        <button type="button"
+                id="close-certificate-modal"
+                class="modal-close"
+                aria-label="Cerrar certificado">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <img id="modal-certificate-image"
+         alt="Vista ampliada del certificado">
+
+    <div class="certificate-modal-actions">
+
+        <a id="modal-certificate-download"
+           class="btn btn-primary"
+           download
+           hidden>
+
+            <i class="fa-solid fa-download"></i>
+            Descargar PDF
+
+        </a>
+
+    </div>
+
+</dialog>
+
+
+    
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="logo">
+                    HS<span>.dev</span>
+                </a>
+
+                <p>
+                    IT Support & Infrastructure
+                </p>
+
+            </div>
+
+            <nav class="footer-nav"
+                 aria-label="Navegación del pie de página">
+
+                <a href="#inicio">Inicio</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#certificaciones">Certificaciones</a>
+                <a href="#contacto">Contacto</a>
+
+            </nav>
+
+            <div class="footer-social">
+
+                <a href="https://github.com/TU-USUARIO"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/TU-USUARIO/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="mailto:correo@ejemplo.com"
+                   aria-label="Correo electrónico">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year">2026</span>
+                Hugo Segura. Todos los derechos reservados.
+            </p>
+
+            <p>
+                Desarrollado con HTML, CSS y JavaScript.
+            </p>
+
+        </div>
+
+    </div>
+
 </footer>
 
-    <!-- Website scripts -->
-    <script src="assets/js/app.js"></script>
+<button type="button"
+        id="back-to-top"
+        class="back-to-top"
+        aria-label="Volver al inicio"
+        hidden>
 
-    <!-- Ion icons scripts -->
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-  </body>
+    <i class="fa-solid fa-arrow-up"
+       aria-hidden="true"></i>
+
+</button>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/proyectos.js"></script>
+    <script src="js/certificados.js"></script>
+</body>
 </html>
