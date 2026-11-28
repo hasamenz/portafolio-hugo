@@ -71,6 +71,13 @@ Resultados de pruebas locales con Lighthouse:
 Pendiente de publicacion en Amazon S3
 y Amazon CloudFront.
 
+## Estado del proyecto
+
+- Desarrollo frontend completado.
+- Performance Mobile: 94/100.
+- Código fuente almacenado en GitHub.
+- Pendiente de despliegue en AWS.
+
 ## Autor
 
 Hugo Segura
