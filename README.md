@@ -77,4 +77,4 @@ Hugo Segura
 
 IT Support & Infrastructure
 
-![Vista previa del portafolio](img/imgportfolio.webp.webp)
+![Vista previa del portafolio](img/imgportfolio.webp)
